@@ -1,0 +1,5 @@
+[run]
+omit =
+    tests/*
+    alembic/*
+    */__init__.py

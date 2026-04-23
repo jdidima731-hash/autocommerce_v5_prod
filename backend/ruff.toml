@@ -1,0 +1,16 @@
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+exclude = [
+    "alembic/versions",
+    ".venv",
+    "tests",
+]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I"]
+ignore = [
+    "E501",   # line too long — handled by formatter
+    "E711",   # comparison to None — SQLAlchemy uses == None
+    "F401",   # unused imports in __init__.py
+]
